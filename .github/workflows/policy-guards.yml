@@ -1,0 +1,60 @@
+name: Policy Guards
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled, ready_for_review]
+
+jobs:
+  cla-gate:
+    name: CLA Gate
+    runs-on: ubuntu-latest
+    steps:
+      - name: Enforce CLA label on external PRs
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const pr = context.payload.pull_request;
+            const owner = context.repo.owner.toLowerCase();
+            const author = (pr.user?.login || '').toLowerCase();
+            const labels = (pr.labels || []).map(l => l.name);
+            const overrideLabel = 'cla:override';
+            const headSha = pr.head.sha;
+
+            // Owner PRs are allowed without CLA label.
+            if (author === owner) {
+              core.info('Repository owner PR detected; CLA check is bypassed.');
+              return;
+            }
+
+            if (labels.includes(overrideLabel)) {
+              core.info(`Override label "${overrideLabel}" found; CLA check bypassed by maintainer.`);
+              return;
+            }
+
+            const checksResponse = await github.rest.checks.listForRef({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              ref: headSha,
+              per_page: 100
+            });
+            const checks = checksResponse.data.check_runs || [];
+
+            const statusesResponse = await github.rest.repos.listCommitStatusesForRef({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              ref: headSha,
+              per_page: 100
+            });
+            const statuses = statusesResponse.data || [];
+
+            const claCheckRun = checks.some(c => /cla|easycla/i.test(c.name || '') && c.conclusion === 'success');
+            const claStatus = statuses.some(s => /cla|easycla/i.test(s.context || '') && s.state === 'success');
+
+            if (!claCheckRun && !claStatus) {
+              core.setFailed(
+                'No successful CLA verification found. Require a successful EasyCLA/cla-assistant check run or commit status.'
+              );
+            } else {
+              core.info('CLA verification check passed via check run or commit status.');
+            }
+

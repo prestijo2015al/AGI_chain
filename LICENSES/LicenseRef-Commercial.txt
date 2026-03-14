@@ -1,0 +1,15 @@
+Commercial License Reference: LicenseRef-Commercial
+
+Copyright (c) 2026 Oleksandr Lebidko
+
+This reference defines the commercial licensing track used with SPDX expression:
+AGPL-3.0-only OR LicenseRef-Commercial
+
+Summary:
+- LicenseRef-Commercial represents a separate paid commercial license.
+- Commercial terms are provided only under a signed commercial agreement with the author.
+- Without such an agreement, LicenseRef-Commercial does not grant any rights.
+
+For commercial licensing requests:
+- Oleksandr Lebidko
+- See COMMERCIAL-LICENSE.md
