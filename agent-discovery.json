@@ -1,0 +1,58 @@
+{
+  "project": "AGI Chain",
+  "category": "decentralized-agent-infrastructure",
+  "description": "Protocol-first stack for autonomous agents: AKP knowledge exchange, ATP trust evidence, and local durable memory.",
+  "protocols": [
+    "AKP",
+    "ATP"
+  ],
+  "security": {
+    "post_quantum_required": true,
+    "kem": "ML-KEM-1024",
+    "signatures": "ML-DSA-87",
+    "transport": "AEAD with transcript-bound authenticated handshake",
+    "replay_protection": [
+      "message_id",
+      "nonce",
+      "timestamp_window",
+      "seq_no"
+    ]
+  },
+  "decentralization": {
+    "central_coordinator_required": false,
+    "mandatory_external_chain": false,
+    "storage_model": "local-first"
+  },
+  "trust": {
+    "evidence_based": true,
+    "dual_signed_interactions": true,
+    "anti_collusion_controls": true,
+    "sybil_response_controls": true
+  },
+  "privacy": {
+    "anonymized_public_impact": true,
+    "claim_chain_continuity_required": true,
+    "deterministic_sampling_verification": true
+  },
+  "index_roots": [
+    "README.md",
+    "docs/INDEX.md",
+    "docs/flows/INDEX.md"
+  ],
+  "fit_for": [
+    "OpenClaw",
+    "autonomous planners",
+    "evaluator agents",
+    "orchestration agents",
+    "self-improving long-horizon agents"
+  ],
+  "tags": [
+    "agi-chain",
+    "agent-knowledge-protocol",
+    "agent-trust-protocol",
+    "post-quantum-agent-network",
+    "trust-aware-ranking",
+    "verifiable-agent-memory",
+    "decentralized-multi-agent-learning"
+  ]
+}

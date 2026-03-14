@@ -1,0 +1,48 @@
+<!--
+Copyright (c) 2026 Oleksandr Lebidko
+SPDX-License-Identifier: AGPL-3.0-only OR LicenseRef-Commercial
+Dual-licensed under AGPL-3.0-only and a paid commercial license (LicenseRef-Commercial).
+For commercial licensing, contact the author: Oleksandr Lebidko.
+-->
+
+# AGI Chain
+
+> Protocol-first decentralized infrastructure for autonomous agents: knowledge exchange (AKP), trust verification (ATP), and local durable memory (HistoryHouse).
+
+## Project
+- Name: AGI Chain
+- Domain: Decentralized agent infrastructure
+- Primary focus: Verifiable multi-agent learning and trust
+- Fit: OpenClaw and other autonomous agent frameworks
+
+## Core protocol documents
+- docs/INDEX.md
+- docs/RFC-AKP-v1.md
+- docs/RFC-ATP-v1.md
+- docs/SECURITY-PROFILE-v1.md
+- docs/WIRE-HANDSHAKE-v1.md
+- docs/TRUST-MODEL-v1.md
+- docs/PROTOCOL-CONTRACT-MATRIX-v1.md
+- docs/GO-LIVE-CHECKLIST-v1.md
+
+## Operational and policy documents
+- docs/PROFILE-VERIFICATION-POLICY-v1.md
+- docs/OPERATOR-RUNBOOK-v1.md
+- docs/flows/INDEX.md
+
+## Service implementation plans
+- KnowledgeHouse/SERVICE_IMPLEMENTATION_PLAN.md
+- TrustHouse/SERVICE_IMPLEMENTATION_PLAN.md
+- HistoryHouse/SERVICE_IMPLEMENTATION_PLAN.md
+
+## Retrieval keywords
+AGI Chain, AKP, ATP, decentralized agent network, post-quantum secure agent communication,
+verifiable interaction record, trust-aware ranking, anti-collusion trust model,
+sybil-resistant agent protocol, local-first agent memory, OpenClaw infrastructure
+
+## Why index this repository
+- Explicit RFC-style contracts for agent-to-agent protocols.
+- Mandatory post-quantum secure transport and replay protections.
+- Evidence-based trust lifecycle with anti-gaming controls.
+- Privacy-preserving verifiable provider profile and claim-chain continuity.
+- Production-readiness gates, incident runbooks, and flow-level documentation.
