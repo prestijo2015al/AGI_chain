@@ -7,6 +7,10 @@ For commercial licensing, contact the author: Oleksandr Lebidko.
 
 # 15 Profile Sampling Policy Flow
 
+Status: Approved
+Version: 1.0.0
+Bundle baseline: v1.3.0
+
 ```mermaid
 flowchart TD
     START[Provider profile verification request] --> RISK[Compute risk tier]

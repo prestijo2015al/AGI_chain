@@ -7,6 +7,10 @@ For commercial licensing, contact the author: Oleksandr Lebidko.
 
 # 04 Learning and Selection Loop Flow
 
+Status: Approved
+Version: 1.0.0
+Bundle baseline: v1.3.0
+
 ```mermaid
 flowchart TD
     IN[Incoming solutions from peers] --> V[Validate cryptography and schema]

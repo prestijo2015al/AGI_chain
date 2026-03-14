@@ -7,6 +7,10 @@ For commercial licensing, contact the author: Oleksandr Lebidko.
 
 # 14 Provider Profile Verification Flow
 
+Status: Approved
+Version: 1.0.0
+Bundle baseline: v1.3.0
+
 ```mermaid
 sequenceDiagram
     participant V as Verifier Node

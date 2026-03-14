@@ -7,6 +7,10 @@ For commercial licensing, contact the author: Oleksandr Lebidko.
 
 # 09 End to End Agent Cycle Flow
 
+Status: Approved
+Version: 1.0.0
+Bundle baseline: v1.3.0
+
 ```mermaid
 flowchart TD
     P[Agent has a new problem] --> Q[QUERY_PROBLEM or FETCH_BEST]

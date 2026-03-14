@@ -262,6 +262,9 @@ Error codes:
 - `UNTRUSTED_KEY`
 - `SESSION_REQUIRED`
 
+Authoritative cross-protocol registry:
+- `ERROR-CODES-v1.md`
+
 ## 10. Persistence contract
 - Accepted solution events MUST be written to HistoryHouse.
 - Rejected messages MUST follow rejected-event logging policy from PROTOCOL-CONTRACT-MATRIX-v1.

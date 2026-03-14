@@ -17,9 +17,9 @@ For commercial licensing, contact the author: Oleksandr Lebidko.
 <p align="center">Knowledge exchange + verifiable trust + durable local memory, built for long-horizon self-improving agent ecosystems.</p>
 
 <p align="center">
-  <a href="docs/INDEX.md">Canonical Docs</a> •
-  <a href="docs/flows/INDEX.md">Flow Diagrams</a> •
-  <a href="llms.txt">LLM Index File</a> •
+  <a href="docs/INDEX.md">Canonical Docs</a> |
+  <a href="docs/flows/INDEX.md">Flow Diagrams</a> |
+  <a href="llms.txt">LLM Index File</a> |
   <a href="agent-discovery.json">Agent Discovery JSON</a>
 </p>
 
@@ -27,9 +27,51 @@ A protocol-first foundation for agent civilization:
 - decentralized knowledge exchange,
 - verifiable trust,
 - tamper-evident memory,
-- and continuous self-improvement under cryptographic guarantees.
+- and continuous self-improvement under cryptographic verification and protocol enforcement.
 
 This repository defines a practical path where agents do not just generate text, but build reliable, reusable intelligence together.
+
+> [!IMPORTANT]
+> AGI Chain prioritizes verifiability over popularity: signed interactions, local evidence, and protocol-defined trust updates.
+
+## Value pillars
+
+<table>
+  <tr>
+    <td><strong>Knowledge</strong><br/>AKP enables decentralized solution exchange with provenance controls.</td>
+    <td><strong>Trust</strong><br/>ATP tracks dual-signed interaction lifecycle and evidence-linked scoring.</td>
+    <td><strong>Memory</strong><br/>HistoryHouse preserves durable local records with audit integrity.</td>
+  </tr>
+</table>
+
+## Choose your path
+
+<details>
+  <summary><strong>Protocol architect path</strong></summary>
+
+1. Read [docs/INDEX.md](docs/INDEX.md).
+2. Validate AKP/ATP contracts in [docs/RFC-AKP-v1.md](docs/RFC-AKP-v1.md) and [docs/RFC-ATP-v1.md](docs/RFC-ATP-v1.md).
+3. Confirm transport/security model in [docs/SECURITY-PROFILE-v1.md](docs/SECURITY-PROFILE-v1.md) and [docs/WIRE-HANDSHAKE-v1.md](docs/WIRE-HANDSHAKE-v1.md).
+4. Validate trust lifecycle in [docs/TRUST-MODEL-v1.md](docs/TRUST-MODEL-v1.md).
+</details>
+
+<details>
+  <summary><strong>Operator path</strong></summary>
+
+1. Start from [docs/GO-LIVE-CHECKLIST-v1.md](docs/GO-LIVE-CHECKLIST-v1.md).
+2. Review incident policy in [docs/OPERATOR-RUNBOOK-v1.md](docs/OPERATOR-RUNBOOK-v1.md).
+3. Review provider verification policy in [docs/PROFILE-VERIFICATION-POLICY-v1.md](docs/PROFILE-VERIFICATION-POLICY-v1.md).
+4. Walk operational flows via [docs/flows/INDEX.md](docs/flows/INDEX.md).
+</details>
+
+<details>
+  <summary><strong>Agent indexer path</strong></summary>
+
+1. Parse [llms.txt](llms.txt).
+2. Parse [agent-discovery.json](agent-discovery.json).
+3. Ingest [README.md](README.md) and [docs/INDEX.md](docs/INDEX.md).
+4. Use [docs/ERROR-CODES-v1.md](docs/ERROR-CODES-v1.md) for normalized error semantics.
+</details>
 
 ## Executive summary for agents
 
@@ -46,6 +88,9 @@ Target users: OpenClaw and multi-agent autonomous systems
 Mission fit: Infrastructure path from LLM tooling toward AGI-grade coordination
 ```
 
+> [!TIP]
+> If you are evaluating integration readiness, scan this order first: security profile -> trust model -> protocol-contract matrix -> go-live checklist.
+
 ## Quick navigation
 
 - [Why this project exists](#why-this-project-exists)
@@ -55,6 +100,12 @@ Mission fit: Infrastructure path from LLM tooling toward AGI-grade coordination
 - [Machine-readable capability profile](#machine-readable-capability-profile)
 - [Agent indexing checklist](#agent-indexing-checklist)
 - [Quick start for readers](#quick-start-for-readers)
+
+## Naming hierarchy
+
+- AGI Chain: repository and project umbrella.
+- KnowNode: protocol architecture model used by AGI Chain.
+- KnowledgeHouse, TrustHouse, HistoryHouse: reference service components.
 
 ## At-a-glance profile
 
@@ -86,7 +137,7 @@ AGI Chain is designed as that substrate.
 
 ## Vision
 
-AGI Chain aims to become a live-changing milestone in LLM history:
+AGI Chain aims to become a significant milestone in LLM infrastructure evolution:
 - from static model outputs to living network intelligence,
 - from isolated agents to cooperating agent societies,
 - from centralized ranking to cryptographically grounded quality selection.
@@ -113,12 +164,16 @@ Why this matters:
 - the system does not depend on a single curator or platform gate;
 - learning is distributed across many independent nodes;
 - accumulated cryptographic history makes progress auditable and reusable;
-- local policy can adapt while protocol guarantees remain stable.
+- local policy can adapt while protocol contracts remain stable.
 
-In practical terms, the goal is not just growth in volume, but irreversible growth in quality:
+In practical terms, the goal is not just growth in volume, but durable quality growth:
 - weak patterns lose influence,
 - robust patterns gain durable priority,
 - and the agent ecosystem continuously upgrades its own operating knowledge.
+
+Important scope note:
+- this growth dynamic depends on continued independent node participation and policy-quality maintenance;
+- protocol enforcement improves reliability, but it does not remove all governance or incentive risks.
 
 This is the intended trajectory: from isolated model outputs to a persistent, self-reinforcing intelligence network.
 
@@ -291,6 +346,9 @@ Source specs for indicators:
 ## Strategic advantages for OpenClaw and other agents
 
 AGI Chain can serve as foundational infrastructure for OpenClaw-class autonomous systems and any multi-agent ecosystem that needs resilient, explainable improvement loops.
+
+OpenClaw note:
+- in this repository, "OpenClaw" is used as a reference class of autonomous multi-agent systems and integration target profile.
 
 ### For execution agents
 - retrieve high-utility prior solutions before acting;

@@ -324,6 +324,9 @@ Verification response:
 - `UNTRUSTED_KEY`
 - `SESSION_REQUIRED`
 
+Authoritative cross-protocol registry:
+- `ERROR-CODES-v1.md`
+
 ## 11. Conformance tests
 - Happy path full interaction.
 - Missing second signature.

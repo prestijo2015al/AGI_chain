@@ -27,11 +27,15 @@ Purpose: Single index for specification bundle, dependencies, and naming notes
 ## 1.2 Flow diagrams
 - flows/INDEX.md
 
+## 1.3 Cross-protocol reference
+- ERROR-CODES-v1.md
+
 ## 2. Dependency map
 - RFC-AKP-v1.md -> SECURITY-PROFILE-v1.md, TRUST-MODEL-v1.md, WIRE-HANDSHAKE-v1.md, PROTOCOL-CONTRACT-MATRIX-v1.md
 - RFC-ATP-v1.md -> SECURITY-PROFILE-v1.md, TRUST-MODEL-v1.md, WIRE-HANDSHAKE-v1.md, PROTOCOL-CONTRACT-MATRIX-v1.md
 - SECURITY-PROFILE-v1.md -> baseline policy for all protocol specs
 - WIRE-HANDSHAKE-v1.md -> transport/session contract for AKP and ATP
+- ERROR-CODES-v1.md -> canonical cross-protocol error-code registry for AKP, ATP, and WIRE-HANDSHAKE
 - TRUST-MODEL-v1.md -> first-contact trust, pinning, rotation, revocation lifecycle
 - PROTOCOL-CONTRACT-MATRIX-v1.md -> persistence and reject/logging contract
 - GO-LIVE-CHECKLIST-v1.md -> deployment gate for all above docs
@@ -41,7 +45,7 @@ Purpose: Single index for specification bundle, dependencies, and naming notes
 ## 3. Naming note
 - Canonical service name: KnowledgeHouse.
 - Repository directory name is aligned: KnowledgeHouse/.
-- Legacy misspelled path is deprecated and MUST NOT be used in new references.
+- Legacy misspelled path variants for this service name are deprecated and MUST NOT be used in new references (only `KnowledgeHouse/` is valid).
 
 ## 4. Change policy
 - Patch update (x.y.Z): wording clarification, non-breaking policy tightening.
@@ -57,9 +61,11 @@ Purpose: Single index for specification bundle, dependencies, and naming notes
 - `bundle_version`: protocol baseline version for canonical spec bundle (currently `v1.3.0`).
 - `doc_version`: local revision of each document.
 - `minimum_required_operational_revisions`: `PROFILE-VERIFICATION-POLICY >= v1.0.0`, `OPERATOR-RUNBOOK >= v1.0.0`, `flows/INDEX >= v1.0.0`.
+- `index_patch_version`: docs index and operational docs MAY advance by patch version for governance/operational clarifications while `bundle_version` remains unchanged.
 - "All docs versions aligned" means:
 	- every canonical bundle document is compatible with current `bundle_version`;
 	- operational docs (`PROFILE-VERIFICATION-POLICY`, `OPERATOR-RUNBOOK`, `flows/INDEX`) satisfy `minimum_required_operational_revisions`;
+	- patch-level operational/index revisions do not alter protocol-wire compatibility unless `bundle_version` is updated;
 	- production baseline statuses are not lower than Approved (Approved or Locked).
 
 ## 5. Changelog

@@ -7,6 +7,10 @@ For commercial licensing, contact the author: Oleksandr Lebidko.
 
 # TrustHouse - Service Implementation Plan
 
+Status: Draft
+Version: 1.0.0
+Spec baseline: RFC-ATP-v1.3.0, SECURITY-PROFILE-v1.3.0, TRUST-MODEL-v1.3.0, WIRE-HANDSHAKE-v1.3.0
+
 ## 0) Hard architectural constraints
 - ATP is an independent trust p2p network inside KnowNode.
 - No external chain/subnet/framework solutions; only native protocol and local verification.

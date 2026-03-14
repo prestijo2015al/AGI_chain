@@ -7,6 +7,10 @@ For commercial licensing, contact the author: Oleksandr Lebidko.
 
 # 13 Attention Economy Flow
 
+Status: Approved
+Version: 1.0.0
+Bundle baseline: v1.3.0
+
 ```mermaid
 flowchart TD
     Q[FETCH_BEST request] --> CAND[Load candidate solutions]

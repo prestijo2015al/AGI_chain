@@ -7,6 +7,10 @@ For commercial licensing, contact the author: Oleksandr Lebidko.
 
 # HistoryHouse - Service Implementation Plan
 
+Status: Draft
+Version: 1.0.0
+Spec baseline: PROTOCOL-CONTRACT-MATRIX-v1.3.0, SECURITY-PROFILE-v1.3.0, TRUST-MODEL-v1.3.0
+
 ## 0) Hard architectural constraints
 - Local-only storage on the agent machine: SQLite + JSON snapshots.
 - Strict ban on external centralized or chain-based storage.

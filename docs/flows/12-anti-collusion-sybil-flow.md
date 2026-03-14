@@ -7,6 +7,10 @@ For commercial licensing, contact the author: Oleksandr Lebidko.
 
 # 12 Anti-Collusion and Sybil Flow
 
+Status: Approved
+Version: 1.0.0
+Bundle baseline: v1.3.0
+
 ```mermaid
 flowchart TD
     EVT[Trust-impacting events stream] --> G[Build reciprocal vote graph]

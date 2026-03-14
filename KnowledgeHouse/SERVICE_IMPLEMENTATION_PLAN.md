@@ -7,6 +7,10 @@ For commercial licensing, contact the author: Oleksandr Lebidko.
 
 # KnowledgeHouse - Service Implementation Plan
 
+Status: Draft
+Version: 1.0.0
+Spec baseline: RFC-AKP-v1.3.0, SECURITY-PROFILE-v1.3.0, TRUST-MODEL-v1.3.0, WIRE-HANDSHAKE-v1.3.0
+
 ## 0) Hard architectural constraints
 - AKP is a custom protocol (SMTP-like model): simple TCP JSON + HTTP fallback.
 - Strict ban on external networks/frameworks: no blockchain, no Bittensor, no Cosmos, no IPFS/Arweave.

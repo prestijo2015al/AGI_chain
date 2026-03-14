@@ -54,11 +54,18 @@ Use one of these standard workflows:
 - Workflow-enforced checks in `.github/workflows/` are authoritative for merge blocking.
 - CONTRIBUTING.md defines contributor process and expectations.
 - `.github/copilot-instructions.md` defines AI writing policy for repository files.
+- If policy text and workflow checks diverge, workflow-enforced checks take precedence for merge decisions.
 
 ## Coding and docs conventions
 - Keep repository files in English.
 - Keep protocol changes explicit and backwards-compatibility impact documented.
 - Do not introduce external blockchain/subnet dependencies into this project architecture.
 - Keep licensing docs synchronized: `LICENSE`, `LICENSE.md`, `LICENSES/AGPL-3.0.txt`, and `LICENSES/LicenseRef-Commercial.txt`.
+
+## Markdown maintenance guardrails
+- Keep README heading anchors stable when updating section titles.
+- If a heading is renamed in `README.md`, update quick-navigation anchor links in the same change.
+- When adding protocol error codes, update `docs/ERROR-CODES-v1.md` before or together with RFC/WIRE edits.
+- When introducing a new flow file, add status/version/bundle-baseline metadata and update `docs/flows/INDEX.md`.
 
 By submitting a contribution, you confirm that you have read and agree with this CONTRIBUTING policy and the CLA process.

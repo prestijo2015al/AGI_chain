@@ -9,7 +9,11 @@ For commercial licensing, contact the author: Oleksandr Lebidko.
 
 Version: 1.0
 Owner: Oleksandr Lebidko
-Project: KnowNode
+Project: AGI Chain (KnowNode architecture)
+
+Naming clarification:
+- "AGI Chain" is the project/repository umbrella.
+- "KnowNode" refers to the underlying architecture and protocol model used by this project.
 
 This Contributor License Agreement ("Agreement") is between the contributor identified in the signature flow ("Contributor") and Oleksandr Lebidko ("Project Owner").
 

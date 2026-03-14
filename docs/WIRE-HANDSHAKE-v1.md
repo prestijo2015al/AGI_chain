@@ -114,6 +114,9 @@ Downgrade protection:
 - PRIVACY_POLICY_REJECTED
 - CHAIN_CONTINUITY_ERROR
 
+Authoritative cross-protocol registry:
+- `ERROR-CODES-v1.md`
+
 ## 9. Required tests
 - Full handshake success.
 - Signature mismatch abort.
